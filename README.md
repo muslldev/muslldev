@@ -10,7 +10,6 @@
 
 ## 🧠 About me
 
-* 🔥 I study at Sber's digital technologies school - **School 21**
 * 🌱 I specialize in **System Administration and DevOps**
 * 🛠️ I have experience in **Frontend**
 * 🎤 I improve **public speaking and communication** skills
